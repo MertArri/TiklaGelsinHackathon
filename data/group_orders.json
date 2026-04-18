@@ -1,0 +1,8 @@
+[
+  {
+    "group_id": "g1",
+    "participants": ["u1", "u2"],
+    "brand": "Burger King",
+    "created_at": "2026-04-10T20:00:00"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "user_id": "u1",
+    "name": "Ahmet",
+    "age": 24,
+    "district": "Kadıköy",
+    "interests": ["müzik", "kahve", "spor"],
+    "favorite_brands": ["Burger King", "Popeyes"],
+    "favorite_categories": ["burger", "tavuk"],
+    "active_windows": ["12:00-14:00", "19:00-22:00"]
+  },
+  {
+    "user_id": "u2",
+    "name": "Ece",
+    "age": 22,
+    "district": "Kadıköy",
+    "interests": ["dans", "müzik", "kahve"],
+    "favorite_brands": ["Burger King", "Sbarro"],
+    "favorite_categories": ["burger", "pizza"],
+    "active_windows": ["13:00-15:00", "20:00-22:00"]
+  },
+  {
+    "user_id": "u3",
+    "name": "Mert",
+    "age": 25,
+    "district": "Beşiktaş",
+    "interests": ["spor", "oyun", "sinema"],
+    "favorite_brands": ["Popeyes", "Subway"],
+    "favorite_categories": ["tavuk", "sandviç"],
+    "active_windows": ["12:00-13:00", "18:00-21:00"]
+  }
+]

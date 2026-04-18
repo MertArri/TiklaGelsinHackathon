@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(explorer.exe:*)",
+      "Bash(cmd.exe /c start \"\" \"C:\\\\Users\\\\darkb\\\\Desktop\\\\hackathon\\\\tikla-gelsin.html\")",
+      "Bash(/mnt/c/Windows/System32/cmd.exe /c start \"\" \"C:\\\\Users\\\\darkb\\\\Desktop\\\\hackathon\\\\tikla-gelsin.html\")",
+      "Bash(python3 -c ':*)",
+      "Read(//tmp/**)",
+      "Bash(ls:*)",
+      "Bash(python3 -m http.server 8080)",
+      "Bash(curl:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(git push:*)",
+      "Bash(git fetch:*)",
+      "Bash(gh auth:*)",
+      "Skill(claude-api)"
+    ]
+  }
+}

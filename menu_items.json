@@ -1,0 +1,3843 @@
+[
+  {
+    "id": "995ee426-d72d-4f1f-aef5-17ad82ddd045",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "f74feffc-2ac8-4143-8431-b6836b7fe5cd",
+    "name": "Whopper",
+    "description": "Ateşte ızgara 100% dana eti, domates, marul, turşu, soğan ve özel sos",
+    "slug": "whopper",
+    "base_price": 189.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/whopper.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "4117cab3-1d9c-41b5-b6be-91394c675125",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 3,
+        "items": [
+          {
+            "id": "8ef4d352-ec7a-4147-ab96-004d2ae7fe67",
+            "name": "Ketçap",
+            "price": 0
+          },
+          {
+            "id": "29446dd8-10a4-4b7f-bdb8-641a850db11d",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "bdff9c13-4b30-408c-a573-9c8423758e32",
+            "name": "Hardal",
+            "price": 0
+          },
+          {
+            "id": "7d0ceef2-8b6f-4d49-8063-df89dcd912bd",
+            "name": "BBQ Sos",
+            "price": 5
+          },
+          {
+            "id": "9f270b6e-6ecf-448f-9d1d-41dd7708a822",
+            "name": "Ranch Sos",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "ed576707-70c2-4b3f-8d98-0ea49a30131e",
+        "name": "Ekstra Malzeme",
+        "min_select": 0,
+        "max_select": 3,
+        "items": [
+          {
+            "id": "dd816b78-a1db-4ace-9d8f-301204b4a14d",
+            "name": "Ekstra Peynir",
+            "price": 15
+          },
+          {
+            "id": "ff026ac6-dd34-4dea-a6e8-5d14820048f2",
+            "name": "Ekstra Et",
+            "price": 35
+          },
+          {
+            "id": "13191587-c043-41a2-9c54-4d2cf8479bb0",
+            "name": "Bacon",
+            "price": 25
+          },
+          {
+            "id": "52f7e8af-bd4f-412a-98c6-26b063ce0ce2",
+            "name": "Jalapeno",
+            "price": 10
+          },
+          {
+            "id": "acc9d4d6-84f5-42a8-9ed5-8a97b37f28fa",
+            "name": "Çıtır Soğan",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "id": "619e3e65-1007-4b8d-9ca9-3abc3afa4402",
+        "name": "Çıkarılacak Malzeme",
+        "min_select": 0,
+        "max_select": 5,
+        "items": [
+          {
+            "id": "df3db022-1fdc-4031-93a4-3f0a2b8c9e14",
+            "name": "Soğansız",
+            "price": 0
+          },
+          {
+            "id": "1b843446-22f1-40d6-b296-a3da0fd18e2d",
+            "name": "Turşusuz",
+            "price": 0
+          },
+          {
+            "id": "d2940403-f1d4-40de-9063-03fde2f377c5",
+            "name": "Marulsuz",
+            "price": 0
+          },
+          {
+            "id": "11c61196-789c-41a4-8be6-27743d931259",
+            "name": "Domatessiz",
+            "price": 0
+          },
+          {
+            "id": "83fcb306-062d-4c2b-8340-5d18b6f5e8e8",
+            "name": "Sosuz",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3202,
+    "avg_rating": 4.3,
+    "tags": [
+      "bestseller",
+      "ateste-izgara"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "68d8ca2a-8257-42da-97ad-aca9546076c3",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "59d24b3f-ced7-4502-a694-d8a138b2b3ec",
+    "name": "Whopper Menü",
+    "description": "Whopper + Patates + İçecek",
+    "slug": "whopper-menu",
+    "base_price": 249.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/whopper-men.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "cfeddf99-6c72-400b-85ae-14a51d02ad34",
+        "name": "Whopper Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "2c2f1900-d697-44d3-97f3-bf8cf0ce4b2e",
+            "name": "Klasik Whopper",
+            "price": 0
+          },
+          {
+            "id": "b39f3942-105c-48b0-8bf7-09a4da07fe02",
+            "name": "Double Whopper",
+            "price": 40
+          },
+          {
+            "id": "0375ed8e-870b-4fd1-bf64-3956f840c8ac",
+            "name": "Whopper Jr.",
+            "price": -30
+          }
+        ]
+      },
+      {
+        "id": "ab917696-5f43-4b1d-9d7b-1c6f12f38fc8",
+        "name": "Patates Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "1e5d2e6f-2939-476a-b1ec-b284316c8661",
+            "name": "Orta Boy Patates",
+            "price": 0
+          },
+          {
+            "id": "7713b829-4f69-4b68-a666-ea1505b763f4",
+            "name": "Büyük Boy Patates",
+            "price": 15
+          },
+          {
+            "id": "31892174-b99e-42c8-98a8-6cb2fc74abbe",
+            "name": "King Boy Patates",
+            "price": 30
+          },
+          {
+            "id": "8f6d9732-85ae-40f5-a97a-132c1cc74670",
+            "name": "Soğan Halkası",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "id": "648c40e2-9cb0-441d-9705-367c1bb48476",
+        "name": "İçecek Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "ec8c9897-edc5-4637-be4f-0324a5e41f2b",
+            "name": "Coca-Cola (Orta)",
+            "price": 0
+          },
+          {
+            "id": "3a7397a8-3960-4ff2-b2fc-ad5c82cfb6b2",
+            "name": "Coca-Cola Zero (Orta)",
+            "price": 0
+          },
+          {
+            "id": "15439ba6-0427-4595-bfb5-d2fbe0b30727",
+            "name": "Fanta (Orta)",
+            "price": 0
+          },
+          {
+            "id": "f7d082de-d0c3-4202-9989-bafdfae7b436",
+            "name": "Sprite (Orta)",
+            "price": 0
+          },
+          {
+            "id": "20cafd56-214e-4eb7-ae84-572ffb3f89c5",
+            "name": "Ayran",
+            "price": 0
+          },
+          {
+            "id": "19c7099d-93fa-4b4e-bfe4-f53cef46906e",
+            "name": "Coca-Cola (Büyük)",
+            "price": 10
+          },
+          {
+            "id": "dc7e9905-5201-4736-801f-a8fc563f8768",
+            "name": "Su",
+            "price": -10
+          }
+        ]
+      },
+      {
+        "id": "e77f3093-8fc4-4ced-ad1b-f06eebc0da98",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 3,
+        "items": [
+          {
+            "id": "e205afc4-b8ab-46db-9044-ec2cc6b4ce95",
+            "name": "Ketçap",
+            "price": 0
+          },
+          {
+            "id": "311565c2-4557-4f63-a1c1-15a7d7c3e93a",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "50d5a8b8-9ff7-414f-b2b1-8f660c73883c",
+            "name": "Hardal",
+            "price": 0
+          },
+          {
+            "id": "af5dc8c3-766a-4816-8d2a-552eebb7ff7c",
+            "name": "BBQ Sos",
+            "price": 5
+          },
+          {
+            "id": "4ec9148b-e00f-40bf-a1ed-d0757f6a09a6",
+            "name": "Ranch Sos",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "784e9990-e5de-453c-9adf-d6b95b5578cb",
+        "name": "Promosyon Tercihi",
+        "min_select": 0,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "2183e3fc-c03f-408c-9483-a1e7c8a598e8",
+            "name": "King Nuggets 4'lü Ekle",
+            "price": 39.99
+          },
+          {
+            "id": "75dd6491-ca84-4dd2-b000-afd560db14ba",
+            "name": "Soğan Halkası Ekle",
+            "price": 29.99
+          },
+          {
+            "id": "9c7625ca-7d5b-4bc3-961b-b942747dc82e",
+            "name": "Sundae Ekle",
+            "price": 24.99
+          },
+          {
+            "id": "91778f40-c07e-4241-942e-69de00fe88e2",
+            "name": "2. Whopper %50 İndirimli",
+            "price": 94.99
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1989,
+    "avg_rating": 3.6,
+    "tags": [
+      "menu",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "8c035a9a-ab27-44ee-9049-99f8e02dc32b",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "f74feffc-2ac8-4143-8431-b6836b7fe5cd",
+    "name": "Double Whopper",
+    "description": "Çift kat ateşte ızgara dana eti ile Double Whopper",
+    "slug": "double-whopper",
+    "base_price": 229.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/double-whopper.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [
+      {
+        "id": "e8dec204-79f2-4fb5-abb1-9b5df9628c9a",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 3,
+        "items": [
+          {
+            "id": "8dc96e87-1663-4553-983a-e6b700e67419",
+            "name": "Ketçap",
+            "price": 0
+          },
+          {
+            "id": "451d4164-24cb-47af-a6e3-29fb6f991209",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "ee222fb1-9511-49c1-91fe-1a44b24816a9",
+            "name": "BBQ Sos",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "ca72a218-008e-478e-9e2c-f233a91000ba",
+        "name": "Ekstra Malzeme",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "d76592d2-5525-4032-903c-9badbae1d9db",
+            "name": "Ekstra Peynir",
+            "price": 15
+          },
+          {
+            "id": "19423046-1d5a-4936-9938-0de660f79abf",
+            "name": "Bacon",
+            "price": 25
+          },
+          {
+            "id": "a46e2011-29b9-4335-b3fa-8824ce6362d2",
+            "name": "Jalapeno",
+            "price": 10
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2251,
+    "avg_rating": 3.6,
+    "tags": [
+      "buyuk-porsiyon"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "50a1300c-d5f8-438f-ba9f-b67485f3d825",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "f74feffc-2ac8-4143-8431-b6836b7fe5cd",
+    "name": "Big King",
+    "description": "İki kat dana eti, özel Big King sosu, marul, peynir",
+    "slug": "big-king",
+    "base_price": 179.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/big-king.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "22bd5076-200a-4fd6-b066-286173f0b0e0",
+        "name": "Ekstra Malzeme",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "7b34a441-4ce5-492e-8229-f9454df7fb09",
+            "name": "Ekstra Peynir",
+            "price": 15
+          },
+          {
+            "id": "68d545cd-db13-4b2a-9a69-7fa7007900fe",
+            "name": "Bacon",
+            "price": 25
+          }
+        ]
+      }
+    ],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 471,
+    "avg_rating": 4.5,
+    "tags": [
+      "klasik"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "5b7e5e6b-40b7-493b-b97a-4837103d6723",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "59d24b3f-ced7-4502-a694-d8a138b2b3ec",
+    "name": "Big King Menü",
+    "description": "Big King + Patates + İçecek",
+    "slug": "big-king-menu",
+    "base_price": 239.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/big-king-men.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "45896e6a-f310-4e12-9a9a-fa49198a4292",
+        "name": "Patates Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "a2fe6187-7c17-4ac3-a9ca-4d6f64a96814",
+            "name": "Orta Boy Patates",
+            "price": 0
+          },
+          {
+            "id": "ca93125d-115f-4ed9-8053-82397f65ea40",
+            "name": "Büyük Boy Patates",
+            "price": 15
+          },
+          {
+            "id": "e2b426f9-f8cc-492f-94eb-fd8d6b96172d",
+            "name": "Soğan Halkası",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "id": "2aeafa27-36da-4bce-8082-aa71fe6cbafd",
+        "name": "İçecek Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "0081a0cc-06bd-4b49-bb17-620d73d8ca59",
+            "name": "Coca-Cola (Orta)",
+            "price": 0
+          },
+          {
+            "id": "0e658f15-068f-4c72-8e2a-0ea1c284249c",
+            "name": "Coca-Cola Zero (Orta)",
+            "price": 0
+          },
+          {
+            "id": "23eb45c9-7aa6-4887-8f47-fb61aacdb057",
+            "name": "Fanta (Orta)",
+            "price": 0
+          },
+          {
+            "id": "e9309e16-0f92-4f9a-9caf-75024bf17674",
+            "name": "Ayran",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 464,
+    "avg_rating": 3.8,
+    "tags": [
+      "menu"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "d6be0c14-2ce9-4a2e-a338-0331c43d7cb6",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "f74feffc-2ac8-4143-8431-b6836b7fe5cd",
+    "name": "Chicken Royale",
+    "description": "Çıtır tavuk fileto, marul, mayonez",
+    "slug": "chicken-royale",
+    "base_price": 169.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/chicken-royale.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "81c0d09e-ec3b-424f-b3f0-245887e6bb33",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "ac0287a0-0104-44c1-982e-1813dda9be33",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "7f039a75-bb19-421a-90ed-a29e3c79048c",
+            "name": "BBQ Sos",
+            "price": 5
+          },
+          {
+            "id": "4548957f-6c73-4676-a0fb-ba7871f1397d",
+            "name": "Ranch Sos",
+            "price": 5
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": true,
+    "is_available": true,
+    "order_count_30d": 2082,
+    "avg_rating": 4.7,
+    "tags": [
+      "tavuk"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "9067fbdc-b747-408e-9f4f-01616bfe386f",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "59d24b3f-ced7-4502-a694-d8a138b2b3ec",
+    "name": "Chicken Royale Menü",
+    "description": "Chicken Royale + Patates + İçecek",
+    "slug": "chicken-royale-menu",
+    "base_price": 229.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/chicken-royale-men.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "f548b616-af12-4a76-a68f-248d2b01db9f",
+        "name": "Patates Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "4ae5a4fc-53d9-487a-9672-238896ca3b29",
+            "name": "Orta Boy Patates",
+            "price": 0
+          },
+          {
+            "id": "f8563ce9-4a62-4c40-8a6a-a742597e1969",
+            "name": "Büyük Boy Patates",
+            "price": 15
+          },
+          {
+            "id": "278fbcd8-506b-46f0-84ca-64f370d58087",
+            "name": "King Boy Patates",
+            "price": 30
+          }
+        ]
+      },
+      {
+        "id": "06226efe-09e3-4940-a09a-b7d2ef1d5c3b",
+        "name": "İçecek Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "92fe08b6-8ba3-4a4b-9b4c-632c011187a9",
+            "name": "Coca-Cola (Orta)",
+            "price": 0
+          },
+          {
+            "id": "8446d6f3-b3d1-452c-b490-d5fe18e2e23d",
+            "name": "Fanta (Orta)",
+            "price": 0
+          },
+          {
+            "id": "f6699029-9265-483b-98cc-75c56f763393",
+            "name": "Ayran",
+            "price": 0
+          },
+          {
+            "id": "17913d4e-b03c-4165-889e-bbe02dbc5c18",
+            "name": "Su",
+            "price": -10
+          }
+        ]
+      },
+      {
+        "id": "648d5ae8-e536-4997-8b6e-51454716a4a5",
+        "name": "Promosyon Tercihi",
+        "min_select": 0,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "f3072b85-e392-4578-b2e9-5d06a6e42b74",
+            "name": "King Nuggets 4'lü Ekle",
+            "price": 39.99
+          },
+          {
+            "id": "5870c039-7dac-4024-a640-49382b6f52bc",
+            "name": "Sundae Ekle",
+            "price": 24.99
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": false,
+    "order_count_30d": 2766,
+    "avg_rating": 3.9,
+    "tags": [
+      "menu",
+      "tavuk"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "8ce07b6a-c92e-4c24-a5da-f52dea046d3f",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "f74feffc-2ac8-4143-8431-b6836b7fe5cd",
+    "name": "Steakhouse Burger",
+    "description": "Steakhouse sos, çıtır soğan halkaları, cheddar peynir",
+    "slug": "steakhouse-burger",
+    "base_price": 209.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/steakhouse-burger.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 148,
+    "avg_rating": 3.7,
+    "tags": [
+      "premium"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "2724f960-fb27-4b46-9148-41a9cd9ca354",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "f74feffc-2ac8-4143-8431-b6836b7fe5cd",
+    "name": "Cheeseburger",
+    "description": "Dana eti, cheddar peynir, turşu, hardal, ketçap",
+    "slug": "cheeseburger",
+    "base_price": 109.99,
+    "discounted_price": 98.14,
+    "image_url": "/images/menu/burger-king/cheeseburger.webp",
+    "preparation_time_min": 6,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": false,
+    "order_count_30d": 3478,
+    "avg_rating": 4,
+    "tags": [
+      "ekonomik",
+      "klasik"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "2ae10aed-050c-400d-b889-d0e400b7a868",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "King Nuggets 6'lı",
+    "description": "6 adet çıtır tavuk nugget",
+    "slug": "king-nuggets-6-li",
+    "base_price": 89.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/king-nuggets-6-l.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "1045de55-4744-44cb-8758-39cec0b42b3a",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "c3ddd7a7-14a8-4590-9ce1-74b154eddaa1",
+            "name": "Ketçap",
+            "price": 0
+          },
+          {
+            "id": "7a10cede-b75c-4ed2-b2b2-82bcd01c099c",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "3b9e86bb-9ffa-4b05-8c19-fb62bdfe81e9",
+            "name": "BBQ Sos",
+            "price": 0
+          },
+          {
+            "id": "d0999cd9-af6d-4fe6-9299-74b0f34903cb",
+            "name": "Ranch Sos",
+            "price": 0
+          },
+          {
+            "id": "84627a18-6a3c-432f-9e40-673c2e69bf7f",
+            "name": "Sweet Chili Sos",
+            "price": 5
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2378,
+    "avg_rating": 4.1,
+    "tags": [
+      "tavuk",
+      "atistirmalik"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "c1f55c13-d604-40b8-a8f5-e73e00c4c5e6",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "King Nuggets 9'lu",
+    "description": "9 adet çıtır tavuk nugget",
+    "slug": "king-nuggets-9-lu",
+    "base_price": 119.99,
+    "discounted_price": 97.49,
+    "image_url": "/images/menu/burger-king/king-nuggets-9-lu.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "254a1c26-0c16-4090-a5e6-417b62140fa5",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "6777d036-3627-479f-801e-b48031ef6632",
+            "name": "Ketçap",
+            "price": 0
+          },
+          {
+            "id": "1cfcc976-a728-4546-bf09-d4ae0396aa0b",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "50365bda-fb53-4792-b2ce-099d45261f42",
+            "name": "BBQ Sos",
+            "price": 0
+          },
+          {
+            "id": "500072c6-234c-4afd-9644-cff668382e07",
+            "name": "Ranch Sos",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 331,
+    "avg_rating": 3.7,
+    "tags": [
+      "tavuk",
+      "atistirmalik"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "a85dc426-87e4-4118-be21-723530919cf3",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Patates Kızartması",
+    "description": "Çıtır patates kızartması",
+    "slug": "patates-kizartmasi",
+    "base_price": 54.99,
+    "discounted_price": 48.31,
+    "image_url": "/images/menu/burger-king/patates-k-zartmas.webp",
+    "preparation_time_min": 4,
+    "choice_groups": [
+      {
+        "id": "3313fd14-d248-4703-9cff-83e0aa28e739",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "8e56237f-1c88-41b2-98b6-aefde6b666ea",
+            "name": "Orta Boy",
+            "price": 0
+          },
+          {
+            "id": "8abf2a91-5722-43d9-a03f-e8e116bbcfe6",
+            "name": "Büyük Boy",
+            "price": 15
+          },
+          {
+            "id": "9fa9eff2-61ea-4552-b370-52a14e8c7e16",
+            "name": "King Boy",
+            "price": 30
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1458,
+    "avg_rating": 4.4,
+    "tags": [
+      "klasik"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "b4cca90d-54ef-4dc7-877c-5e760ca0af3d",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Soğan Halkası",
+    "description": "Çıtır soğan halkaları",
+    "slug": "sogan-halkasi",
+    "base_price": 64.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/so-an-halkas.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 265,
+    "avg_rating": 4.7,
+    "tags": [
+      "atistirmalik"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "076fe19e-044b-4957-9cda-88c8b2bf5ac3",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Coca-Cola",
+    "description": "Coca-Cola",
+    "slug": "coca-cola",
+    "base_price": 39.99,
+    "discounted_price": 35.75,
+    "image_url": "/images/menu/burger-king/coca-cola.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [
+      {
+        "id": "18cf1b81-0d42-4829-a1e7-ee7520094d8d",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "833eb5e2-eb07-446a-9827-27e35bd3aa49",
+            "name": "Küçük",
+            "price": -10
+          },
+          {
+            "id": "bd36a815-c858-4866-8aff-d5335d7e138c",
+            "name": "Orta",
+            "price": 0
+          },
+          {
+            "id": "2c0eeb61-168c-476e-9177-411d373228af",
+            "name": "Büyük",
+            "price": 15
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2288,
+    "avg_rating": 4.8,
+    "tags": [
+      "icecek"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "1da95b44-2b5a-4691-afe6-671f646e6d3a",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Ayran",
+    "description": "Geleneksel ayran",
+    "slug": "ayran",
+    "base_price": 29.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/ayran.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 851,
+    "avg_rating": 5,
+    "tags": [
+      "icecek",
+      "geleneksel"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "c2f730ba-b3a9-4644-8e8a-6599710cc3c4",
+    "brand_id": "brand_burger_king",
+    "brand_name": "Burger King",
+    "category_id": "c9f03245-7bdc-4f65-8c79-371db9e6cbcb",
+    "name": "Sundae Çikolata",
+    "description": "Yumuşak dondurma üzeri çikolata sos",
+    "slug": "sundae-cikolata",
+    "base_price": 49.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/burger-king/sundae-ikolata.webp",
+    "preparation_time_min": 2,
+    "choice_groups": [
+      {
+        "id": "446f0fd7-7f44-4ea8-ad98-c7782e801864",
+        "name": "Sos Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "3ecd0e32-3918-4a2d-b2b9-2f52264c2986",
+            "name": "Çikolata Sos",
+            "price": 0
+          },
+          {
+            "id": "296021a8-4fc2-43a1-a0cf-209be03d11f4",
+            "name": "Karamel Sos",
+            "price": 0
+          },
+          {
+            "id": "505a5877-6648-4e4b-b415-fab407fae34d",
+            "name": "Çilek Sos",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 306,
+    "avg_rating": 4.4,
+    "tags": [
+      "tatli"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "a3869dd3-5636-4e37-8f03-296bded7f62a",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "6da07348-5810-496c-963c-a14d8e561d58",
+    "name": "Klasik Tavuk 2'li",
+    "description": "2 parça klasik çıtır tavuk",
+    "slug": "klasik-tavuk-2-li",
+    "base_price": 149.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/klasik-tavuk-2-li.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [
+      {
+        "id": "98826a12-26c9-4116-ba81-49fcb7ac8d91",
+        "name": "Pişirme Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "e7f909e7-0725-4b89-a8da-b22e9a324061",
+            "name": "Klasik (Original)",
+            "price": 0
+          },
+          {
+            "id": "e57efeb3-b822-4365-b538-bcd7036b2b37",
+            "name": "Acılı (Spicy)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "id": "11268d1e-416b-4689-8a01-f14787d9009f",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "7326b3ad-cbfe-4739-a208-d5013b783994",
+            "name": "Cajun Sos",
+            "price": 0
+          },
+          {
+            "id": "42077ff2-c613-4e13-aa28-47786579ee88",
+            "name": "Sarımsaklı Sos",
+            "price": 0
+          },
+          {
+            "id": "b48969f3-02af-4ec4-8780-2a4d59f8c9fd",
+            "name": "Acı Sos",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2332,
+    "avg_rating": 4.7,
+    "tags": [
+      "klasik",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "f1d31274-7510-41b7-8658-25c93f51f04c",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "6da07348-5810-496c-963c-a14d8e561d58",
+    "name": "Klasik Tavuk 4'lü",
+    "description": "4 parça klasik çıtır tavuk",
+    "slug": "klasik-tavuk-4-lu",
+    "base_price": 249.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/klasik-tavuk-4-l.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [
+      {
+        "id": "f730ec4f-08f4-4c19-81b8-3c89716994dc",
+        "name": "Pişirme Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "4315d586-a266-4278-8906-7b20c0164146",
+            "name": "Klasik (Original)",
+            "price": 0
+          },
+          {
+            "id": "1e579200-3d88-4e70-a511-6bfd728b980b",
+            "name": "Acılı (Spicy)",
+            "price": 0
+          },
+          {
+            "id": "beb57124-014d-41f0-951f-19bcebae4fa1",
+            "name": "Karışık (2 Klasik + 2 Acılı)",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": true,
+    "is_available": true,
+    "order_count_30d": 1716,
+    "avg_rating": 4.2,
+    "tags": [
+      "buyuk-porsiyon"
+    ],
+    "allergens": [
+      "gluten",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "292d3e76-537d-4430-9588-2e52db202af7",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "6da07348-5810-496c-963c-a14d8e561d58",
+    "name": "Aile Kovası",
+    "description": "12 parça tavuk + büyük patates + 4 sos",
+    "slug": "aile-kovasi",
+    "base_price": 549.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/aile-kovas.webp",
+    "preparation_time_min": 15,
+    "choice_groups": [
+      {
+        "id": "f52d9645-e687-43f2-a58a-ed869cd67144",
+        "name": "Pişirme Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "9825a205-4e46-4ddd-8f76-b00d39ebf61f",
+            "name": "Tamamı Klasik",
+            "price": 0
+          },
+          {
+            "id": "96e31655-941c-4649-84ad-dec16a1bf32b",
+            "name": "Tamamı Acılı",
+            "price": 0
+          },
+          {
+            "id": "9fe9b836-6a99-42e8-9cf6-f3a546560ea5",
+            "name": "Karışık (6+6)",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "id": "7aae5179-29db-4a23-9832-7feccb4f0e74",
+        "name": "Yan Ürün Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "9396a26f-d68d-4e0d-8f6e-26cc79ff25be",
+            "name": "Büyük Cajun Patates",
+            "price": 0
+          },
+          {
+            "id": "c6b4160b-a3e7-4e23-b0bf-6b54d073fe02",
+            "name": "Büyük Klasik Patates",
+            "price": 0
+          },
+          {
+            "id": "cad65a3a-928e-4d76-a305-ce11f5b2a6a0",
+            "name": "Coleslaw + Orta Patates",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "id": "9796e5f9-d8dc-422c-a6c4-7c1d8d3f63e0",
+        "name": "İçecek Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "10610d83-5229-4a1d-81eb-3ba86919e619",
+            "name": "4x Coca-Cola (Orta)",
+            "price": 0
+          },
+          {
+            "id": "66394934-3fae-48d4-8c65-7b538e762816",
+            "name": "4x Ayran",
+            "price": 0
+          },
+          {
+            "id": "0b4050ee-c96d-48db-b8c6-9595ea80ec5f",
+            "name": "2x Coca-Cola + 2x Ayran",
+            "price": 0
+          },
+          {
+            "id": "11d6d93e-2e1c-41c7-9065-524fb566781a",
+            "name": "2L Coca-Cola",
+            "price": 10
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2981,
+    "avg_rating": 4.8,
+    "tags": [
+      "aile",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "5619462b-3729-43d5-844f-ad6102fbbe00",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "6da07348-5810-496c-963c-a14d8e561d58",
+    "name": "Popcorn Chicken",
+    "description": "Çıtır tavuk lokmaları",
+    "slug": "popcorn-chicken",
+    "base_price": 109.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/popcorn-chicken.webp",
+    "preparation_time_min": 7,
+    "choice_groups": [
+      {
+        "id": "8d585a4f-44ac-4980-a536-6ff11f903b4b",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "7372e4c6-acf6-4cdc-8093-ac2a6969e390",
+            "name": "Normal Porsiyon",
+            "price": 0
+          },
+          {
+            "id": "f64bc437-fa59-44c4-8988-b550de23846d",
+            "name": "Büyük Porsiyon",
+            "price": 30
+          }
+        ]
+      },
+      {
+        "id": "f7195ab6-3638-4118-9b1d-28b374eedc4b",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "8420e796-c87d-4f7f-b060-f5024757f521",
+            "name": "Cajun Sos",
+            "price": 0
+          },
+          {
+            "id": "898eecc4-4f67-4f54-8d7c-3f944b43627b",
+            "name": "Acı Sos",
+            "price": 0
+          },
+          {
+            "id": "4d3f6a90-7af5-425e-8338-5afdbd7220f4",
+            "name": "Ranch Sos",
+            "price": 5
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2820,
+    "avg_rating": 4.3,
+    "tags": [
+      "atistirmalik",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "50c7d99e-1660-4a3a-965a-c03c3d4100e2",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "59d24b3f-ced7-4502-a694-d8a138b2b3ec",
+    "name": "Tavuk Burger Menü",
+    "description": "Tavuk Burger + Patates + İçecek",
+    "slug": "tavuk-burger-menu",
+    "base_price": 199.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/tavuk-burger-men.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "5113cb87-1e46-4a69-add6-e85b80cbb559",
+        "name": "Burger Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "aae030a3-c5da-428b-803b-76e261223244",
+            "name": "Klasik Tavuk Burger",
+            "price": 0
+          },
+          {
+            "id": "6844ea68-6d98-4393-9387-0d3d9e075301",
+            "name": "Spicy Tavuk Burger",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "id": "e1796db9-ec7c-42f3-8ccc-070009b5da1e",
+        "name": "Patates Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "99ab21ec-f7e9-443b-929a-c93056fbe37a",
+            "name": "Orta Cajun Patates",
+            "price": 0
+          },
+          {
+            "id": "265856b9-171a-4aac-981d-d2936b0b66f8",
+            "name": "Büyük Cajun Patates",
+            "price": 15
+          },
+          {
+            "id": "aca0f391-38a0-4012-b5b3-7445e88d63a8",
+            "name": "Orta Klasik Patates",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "id": "0ce85400-2f75-423f-95b2-222b56570125",
+        "name": "İçecek Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "ff579b78-b062-4ef8-80f1-a48374390d1f",
+            "name": "Coca-Cola (Orta)",
+            "price": 0
+          },
+          {
+            "id": "bfe9b500-4387-403c-975b-3a9aa8e373d3",
+            "name": "Fanta (Orta)",
+            "price": 0
+          },
+          {
+            "id": "9fd33af4-a14e-4175-b461-d53ff848d689",
+            "name": "Ayran",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2881,
+    "avg_rating": 4.1,
+    "tags": [
+      "menu",
+      "burger"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "3d445c47-ef2f-4181-b591-9b8ae17f49a4",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Biscuit",
+    "description": "Sıcak Popeyes biscuit",
+    "slug": "biscuit",
+    "base_price": 39.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/biscuit.webp",
+    "preparation_time_min": 3,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1654,
+    "avg_rating": 3.7,
+    "tags": [
+      "klasik"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "e9ab2766-5714-4cd6-b241-7536fbef3d35",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Cajun Patates",
+    "description": "Baharatlı cajun patates",
+    "slug": "cajun-patates",
+    "base_price": 59.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/cajun-patates.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "b93eeefc-3a2f-448b-8544-2b1df9f722fe",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "a1907786-980d-4606-8027-97516918215b",
+            "name": "Orta",
+            "price": 0
+          },
+          {
+            "id": "0190895b-30cc-40b8-b468-1239e340063a",
+            "name": "Büyük",
+            "price": 20
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 687,
+    "avg_rating": 4.1,
+    "tags": [
+      "baharatli"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "d6711201-2eeb-4064-82b7-403b03e24d99",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Coca-Cola",
+    "description": "Coca-Cola",
+    "slug": "coca-cola",
+    "base_price": 39.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/coca-cola.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [
+      {
+        "id": "cf332542-53c8-4bf6-b16c-40190b2cb69e",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "26933d44-f1ac-4c21-9f87-0e3a81a8638c",
+            "name": "Orta",
+            "price": 0
+          },
+          {
+            "id": "f5d214a2-d8c6-4979-b661-e8d9be1dcad9",
+            "name": "Büyük",
+            "price": 10
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2784,
+    "avg_rating": 3.6,
+    "tags": [
+      "icecek"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "19024246-8216-42bd-9881-4b2dde174308",
+    "brand_id": "brand_popeyes",
+    "brand_name": "Popeyes",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Ayran",
+    "description": "Geleneksel ayran",
+    "slug": "ayran",
+    "base_price": 29.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/popeyes/ayran.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3016,
+    "avg_rating": 4.5,
+    "tags": [
+      "icecek"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "858ce57f-e7f3-431a-984a-374b182deeb2",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "d72a3bba-f98b-4d43-80f7-6399c32e3b23",
+    "name": "Classic Roast Beef",
+    "description": "Klasik kızarmış dana eti sandviçi",
+    "slug": "classic-roast-beef",
+    "base_price": 159.99,
+    "discounted_price": 138.71,
+    "image_url": "/images/menu/arbys/classic-roast-beef.webp",
+    "preparation_time_min": 7,
+    "choice_groups": [
+      {
+        "id": "eb9f0625-e403-4ed3-9a14-2d0e30a289a4",
+        "name": "Ekstra Malzeme",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "bfca3e14-b94e-4d79-93f2-5d6189b30576",
+            "name": "Ekstra Et",
+            "price": 30
+          },
+          {
+            "id": "ec5057ed-016b-4fc1-8edd-dfc08dc9d84b",
+            "name": "Cheddar Peynir",
+            "price": 15
+          },
+          {
+            "id": "fbda8453-4236-415d-9a1e-9cffb7ef2811",
+            "name": "Bacon",
+            "price": 20
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2076,
+    "avg_rating": 4.4,
+    "tags": [
+      "bestseller",
+      "klasik"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "88f4c4bc-2f26-46e5-9239-5c3d2776eb91",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "59d24b3f-ced7-4502-a694-d8a138b2b3ec",
+    "name": "Classic Roast Beef Menü",
+    "description": "Classic Roast Beef + Curly Fries + İçecek",
+    "slug": "classic-roast-beef-menu",
+    "base_price": 219.99,
+    "discounted_price": 197.9,
+    "image_url": "/images/menu/arbys/classic-roast-beef-men.webp",
+    "preparation_time_min": 7,
+    "choice_groups": [
+      {
+        "id": "5873a284-4e72-44f7-8fe7-66eccd468dea",
+        "name": "Patates Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "5372218c-b8c1-48fc-ae36-a4da89750f84",
+            "name": "Orta Curly Fries",
+            "price": 0
+          },
+          {
+            "id": "4fbf1b6d-31d9-4bfa-8a34-ba66feec6e16",
+            "name": "Büyük Curly Fries",
+            "price": 15
+          },
+          {
+            "id": "fbcb1136-7aed-4d59-9591-850192ba94f7",
+            "name": "Mozzarella Sticks (4'lü)",
+            "price": 20
+          }
+        ]
+      },
+      {
+        "id": "3445ff8a-be46-4d2b-beb1-22edfa80756d",
+        "name": "İçecek Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "6bc0ad0d-f6db-4729-9ee9-f44f5e78714b",
+            "name": "Coca-Cola (Orta)",
+            "price": 0
+          },
+          {
+            "id": "a79972e2-2e82-49e1-b5cf-e03fe077277d",
+            "name": "Fanta (Orta)",
+            "price": 0
+          },
+          {
+            "id": "cbda4c49-76c5-40ad-8251-d5bbbf9407a8",
+            "name": "Ayran",
+            "price": 0
+          },
+          {
+            "id": "6c23b8d6-3a86-4532-a5a7-70243081d021",
+            "name": "Milkshake Çikolata",
+            "price": 30
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1703,
+    "avg_rating": 4.9,
+    "tags": [
+      "menu",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "b5d626fc-82f8-45c5-a74a-87bb2ad219c7",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "d72a3bba-f98b-4d43-80f7-6399c32e3b23",
+    "name": "Beef 'n Cheddar",
+    "description": "Dana eti, cheddar peynir sosu, soğan halkası",
+    "slug": "beef-n-cheddar",
+    "base_price": 179.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/arbys/beef-n-cheddar.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2404,
+    "avg_rating": 4.4,
+    "tags": [
+      "peynirli"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "c21ca51d-6e5c-4204-b5e4-acda7d28e4a1",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "d72a3bba-f98b-4d43-80f7-6399c32e3b23",
+    "name": "Smokehouse Brisket",
+    "description": "Füme brisket, gouda peynir, çıtır soğan",
+    "slug": "smokehouse-brisket",
+    "base_price": 199.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/arbys/smokehouse-brisket.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2157,
+    "avg_rating": 4.9,
+    "tags": [
+      "premium",
+      "fume"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "22120f8e-f30f-4987-a420-a528c2d76d7d",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Curly Fries",
+    "description": "Baharatlı kıvırcık patates",
+    "slug": "curly-fries",
+    "base_price": 59.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/arbys/curly-fries.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "a3aaf0cb-51e7-495a-8009-b7a091b8500f",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "57d71b1a-0ebe-49b3-8769-4864870f6d3e",
+            "name": "Orta",
+            "price": 0
+          },
+          {
+            "id": "6ca19a1c-820f-40d3-84d0-509cd3b0c579",
+            "name": "Büyük",
+            "price": 15
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1996,
+    "avg_rating": 3.8,
+    "tags": [
+      "baharatli",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "da120a29-959f-483e-aaea-0c0b0e91773f",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Mozzarella Sticks",
+    "description": "Çıtır mozzarella çubukları (6'lı)",
+    "slug": "mozzarella-sticks",
+    "base_price": 79.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/arbys/mozzarella-sticks.webp",
+    "preparation_time_min": 6,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1350,
+    "avg_rating": 4.3,
+    "tags": [
+      "peynirli",
+      "atistirmalik"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "f695586d-354a-48fa-99a0-96e5ccc6b4ce",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Milkshake",
+    "description": "Milkshake",
+    "slug": "milkshake",
+    "base_price": 69.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/arbys/milkshake.webp",
+    "preparation_time_min": 3,
+    "choice_groups": [
+      {
+        "id": "3a45bc90-17e4-4a49-b004-37d5629064df",
+        "name": "Aroma",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "504ddfa0-a035-48d1-a171-ad68b78744cf",
+            "name": "Çikolata",
+            "price": 0
+          },
+          {
+            "id": "c1ec4387-3717-436b-9c2f-904d91a35255",
+            "name": "Vanilya",
+            "price": 0
+          },
+          {
+            "id": "96caaf08-296e-4358-b6ed-2d5b98acae7c",
+            "name": "Çilek",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2579,
+    "avg_rating": 4.3,
+    "tags": [
+      "icecek",
+      "tatli"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "9b3a7b53-f362-4b1d-af01-d62c811464f3",
+    "brand_id": "brand_arbys",
+    "brand_name": "Arby's",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Ayran",
+    "description": "Geleneksel ayran",
+    "slug": "ayran",
+    "base_price": 29.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/arbys/ayran.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 481,
+    "avg_rating": 3.6,
+    "tags": [
+      "icecek"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "b952f0e9-1861-4a8e-8a7e-cad3c2e0a157",
+    "brand_id": "brand_subway",
+    "brand_name": "Subway",
+    "category_id": "d72a3bba-f98b-4d43-80f7-6399c32e3b23",
+    "name": "Tavuklu Sub",
+    "description": "Izgara tavuk, taze sebzeler",
+    "slug": "tavuklu-sub",
+    "base_price": 129.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/subway/tavuklu-sub.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "068f25c2-a5db-432a-ab10-6980fea173f6",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "d5f4e340-fd84-467c-a9b3-3b933a01838c",
+            "name": "15 cm",
+            "price": 0
+          },
+          {
+            "id": "a3efd1ca-4f13-4343-8130-78ae0e996f51",
+            "name": "30 cm",
+            "price": 60
+          }
+        ]
+      },
+      {
+        "id": "6dd82ff2-95b1-43a8-9ae6-6d023a86a61d",
+        "name": "Ekmek Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "3feb631d-ac55-4d47-85f6-9b55d3d38ede",
+            "name": "İtalyan Beyaz",
+            "price": 0
+          },
+          {
+            "id": "099f656d-259e-4b8b-8341-fad09e45e193",
+            "name": "Tam Buğday",
+            "price": 0
+          },
+          {
+            "id": "98d646fa-e629-4b5a-92a7-bb1f0efdc283",
+            "name": "Peynirli İtalyan",
+            "price": 5
+          },
+          {
+            "id": "09bf0cd7-da07-480f-b7ef-c1ddd39ac48b",
+            "name": "Çok Tahıllı",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "e719e505-ecb9-4baa-be9b-6674005977c9",
+        "name": "Sebze Tercihi",
+        "min_select": 0,
+        "max_select": 8,
+        "items": [
+          {
+            "id": "e6fe7070-1e79-434b-ad33-b644f95dd78e",
+            "name": "Marul",
+            "price": 0
+          },
+          {
+            "id": "e60b23b1-a881-45e7-a351-eb1855024905",
+            "name": "Domates",
+            "price": 0
+          },
+          {
+            "id": "8e598af2-c2fe-4c18-9da4-eedc4c301ce9",
+            "name": "Salatalık",
+            "price": 0
+          },
+          {
+            "id": "6d6d9b25-4839-4fd4-ba2e-c55b5e0a2fab",
+            "name": "Soğan",
+            "price": 0
+          },
+          {
+            "id": "426f023c-b0c3-45fd-b270-59872c363738",
+            "name": "Yeşil Biber",
+            "price": 0
+          },
+          {
+            "id": "ba85517c-68ea-468e-8ce4-8fd7241ce698",
+            "name": "Zeytin",
+            "price": 0
+          },
+          {
+            "id": "ee1c0d38-c388-4d20-baf0-2e77da913ccb",
+            "name": "Turşu",
+            "price": 0
+          },
+          {
+            "id": "9530de7e-b864-4669-addd-126370ebc816",
+            "name": "Jalapeno",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "id": "e515f349-9ce6-467a-92f8-0241c2e47495",
+        "name": "Sos Seçimi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "8dc60784-7162-43c5-aa80-bea89faf2032",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "a9555386-64f5-4c44-82ea-57d5a90c898d",
+            "name": "Ranch",
+            "price": 0
+          },
+          {
+            "id": "d9835a0b-d15e-4c53-b456-96356aa51f7a",
+            "name": "Bal Hardal",
+            "price": 0
+          },
+          {
+            "id": "8189ae10-3729-411f-9fe9-a092358cfe4b",
+            "name": "Chipotle",
+            "price": 0
+          },
+          {
+            "id": "f502d2b8-7b2d-40f7-9f60-b44526f6f3e1",
+            "name": "Sweet Onion",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "id": "15d89c44-8b5f-42e3-aea5-43709dd456bb",
+        "name": "Ekstra Malzeme",
+        "min_select": 0,
+        "max_select": 3,
+        "items": [
+          {
+            "id": "eb260a0b-04cb-453a-ba70-9e1a9ff2181a",
+            "name": "Ekstra Peynir",
+            "price": 15
+          },
+          {
+            "id": "45e6d835-3c6f-4180-97cc-1d2694d1f3e2",
+            "name": "Ekstra Tavuk",
+            "price": 25
+          },
+          {
+            "id": "9d82816f-cf0c-4986-ba10-a6a63c700974",
+            "name": "Avokado",
+            "price": 20
+          },
+          {
+            "id": "f7c53348-3ad7-426e-b8dd-9e1ef4539cf1",
+            "name": "Bacon",
+            "price": 20
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2501,
+    "avg_rating": 3.9,
+    "tags": [
+      "tavuk",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "c37cf133-0af3-487c-8ede-d0364278fbc7",
+    "brand_id": "brand_subway",
+    "brand_name": "Subway",
+    "category_id": "d72a3bba-f98b-4d43-80f7-6399c32e3b23",
+    "name": "Italian BMT",
+    "description": "Salam, pepperoni, jambon",
+    "slug": "italian-bmt",
+    "base_price": 139.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/subway/italian-bmt.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "f6ec57b5-4579-44df-9756-0bd674fe5b9b",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "fe716068-65a2-4f4d-bc0b-009dbb1372f1",
+            "name": "15 cm",
+            "price": 0
+          },
+          {
+            "id": "2b5fc3c5-cf47-4685-bfce-87c067c971cd",
+            "name": "30 cm",
+            "price": 60
+          }
+        ]
+      },
+      {
+        "id": "7dd443b3-a093-4924-aff5-d983542849aa",
+        "name": "Ekmek Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "b5d88c4d-44eb-4e8e-98d5-78a505660129",
+            "name": "İtalyan Beyaz",
+            "price": 0
+          },
+          {
+            "id": "0a5dc04b-8a6a-40ba-aa80-100190801b58",
+            "name": "Tam Buğday",
+            "price": 0
+          },
+          {
+            "id": "f5cdf98d-1326-444c-a66b-e7c7538285b4",
+            "name": "Peynirli İtalyan",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "1b63a381-1dbf-4ab9-b5d7-952002863bf1",
+        "name": "Sos Seçimi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "3ea8e134-4094-43c6-b902-37509a3c2013",
+            "name": "Mayonez",
+            "price": 0
+          },
+          {
+            "id": "c5147ba7-d40c-4dff-8c80-b4a406200194",
+            "name": "Hardal",
+            "price": 0
+          },
+          {
+            "id": "1fdf147c-8c0f-4614-bd2b-2842c4cb9f0d",
+            "name": "Ranch",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": false,
+    "order_count_30d": 2779,
+    "avg_rating": 4.7,
+    "tags": [
+      "klasik",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "74fd3719-8002-45b8-96bb-55b5a13c59d1",
+    "brand_id": "brand_subway",
+    "brand_name": "Subway",
+    "category_id": "d72a3bba-f98b-4d43-80f7-6399c32e3b23",
+    "name": "Steak & Cheese",
+    "description": "Biftek dilimleri, erimiş peynir",
+    "slug": "steak-cheese",
+    "base_price": 159.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/subway/steak-cheese.webp",
+    "preparation_time_min": 6,
+    "choice_groups": [
+      {
+        "id": "13cb4f89-ff03-4d72-8260-7c104de9f6ba",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "bd369c28-e925-47d5-bb05-b4f98101c95d",
+            "name": "15 cm",
+            "price": 0
+          },
+          {
+            "id": "f81e3886-ee75-4c01-b1ed-47b03d30f378",
+            "name": "30 cm",
+            "price": 70
+          }
+        ]
+      },
+      {
+        "id": "54dc0e57-03ea-4488-8867-64eac287f848",
+        "name": "Peynir Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "664e6cd2-81c5-44d7-92e1-55be691a7d57",
+            "name": "Cheddar",
+            "price": 0
+          },
+          {
+            "id": "b139fbdc-7f76-4adb-8239-6e6da52d76c0",
+            "name": "Mozzarella",
+            "price": 0
+          },
+          {
+            "id": "5afeb59e-d6ad-4781-843c-fbc06bc69044",
+            "name": "Swiss",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": false,
+    "order_count_30d": 1936,
+    "avg_rating": 4.4,
+    "tags": [
+      "et",
+      "peynirli"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "3ab13171-ea40-43cc-89da-49e77690533a",
+    "brand_id": "brand_subway",
+    "brand_name": "Subway",
+    "category_id": "c9f03245-7bdc-4f65-8c79-371db9e6cbcb",
+    "name": "Cookie",
+    "description": "Taze pişmiş cookie",
+    "slug": "cookie",
+    "base_price": 34.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/subway/cookie.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [
+      {
+        "id": "9f685fcf-bdf5-4ea3-b4c1-239a9f661c27",
+        "name": "Çeşit",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "76293564-09c9-4c4d-a15d-2b5887f9d5ea",
+            "name": "Çikolata Parçalı",
+            "price": 0
+          },
+          {
+            "id": "8c945347-734f-43e7-b75b-37b2330a0898",
+            "name": "Double Çikolata",
+            "price": 0
+          },
+          {
+            "id": "5e360625-52d8-416d-8499-26c04181a1c7",
+            "name": "Beyaz Çikolata Macadamia",
+            "price": 5
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1683,
+    "avg_rating": 3.8,
+    "tags": [
+      "tatli"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "a761cc5e-316d-40ab-8cdf-76f519489593",
+    "brand_id": "brand_subway",
+    "brand_name": "Subway",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Coca-Cola",
+    "description": "Coca-Cola",
+    "slug": "coca-cola",
+    "base_price": 39.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/subway/coca-cola.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3212,
+    "avg_rating": 4,
+    "tags": [
+      "icecek"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "1576d9b0-25ca-4bc7-9201-52874ca82cba",
+    "brand_id": "brand_sbarro",
+    "brand_name": "Sbarro",
+    "category_id": "c794248b-f544-48fa-adf1-82f09f80b680",
+    "name": "Pepperoni Pizza",
+    "description": "Pepperoni, mozzarella, domates sosu",
+    "slug": "pepperoni-pizza",
+    "base_price": 89.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/sbarro/pepperoni-pizza.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "7af71c33-e8f2-41b7-9068-eafd87001a36",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "4239b742-5332-4ae8-b779-b960c414f5ce",
+            "name": "1 Dilim",
+            "price": 0
+          },
+          {
+            "id": "66c91e92-0e8b-49c4-94ad-ff0fd5c7ea73",
+            "name": "Bütün Pizza (8 Dilim)",
+            "price": 210
+          }
+        ]
+      },
+      {
+        "id": "70e34ef6-6d50-4f4d-b39d-2b1a45f6e5d3",
+        "name": "Ekstra Malzeme",
+        "min_select": 0,
+        "max_select": 3,
+        "items": [
+          {
+            "id": "4707c21d-5cb2-4569-85ef-7f6240b39915",
+            "name": "Ekstra Pepperoni",
+            "price": 20
+          },
+          {
+            "id": "501dc8b4-30f4-4840-b76e-9709ad7b263e",
+            "name": "Ekstra Mozzarella",
+            "price": 15
+          },
+          {
+            "id": "61f2ce61-cb63-4af4-8a7b-932234db73e3",
+            "name": "Jalapeno",
+            "price": 10
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1045,
+    "avg_rating": 4.3,
+    "tags": [
+      "bestseller",
+      "klasik"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "2d654f6f-37a6-4d0c-8849-ecb3a7893ef9",
+    "brand_id": "brand_sbarro",
+    "brand_name": "Sbarro",
+    "category_id": "c794248b-f544-48fa-adf1-82f09f80b680",
+    "name": "Margherita Pizza",
+    "description": "Mozzarella, domates sosu, fesleğen",
+    "slug": "margherita-pizza",
+    "base_price": 79.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/sbarro/margherita-pizza.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [
+      {
+        "id": "c131acbb-dcf5-4e3d-884a-a6b0a491532a",
+        "name": "Boyut",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "2c36b3bd-1c91-4e51-873a-b6e1ac3ebe6b",
+            "name": "1 Dilim",
+            "price": 0
+          },
+          {
+            "id": "f9153b59-557f-425a-9414-d911173ef734",
+            "name": "Bütün Pizza (8 Dilim)",
+            "price": 190
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1357,
+    "avg_rating": 4.3,
+    "tags": [
+      "klasik",
+      "vejetaryen"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "2ddccb79-4d30-4bfe-a7be-d2dffba97cfa",
+    "brand_id": "brand_sbarro",
+    "brand_name": "Sbarro",
+    "category_id": "c794248b-f544-48fa-adf1-82f09f80b680",
+    "name": "Stromboli",
+    "description": "Rulo pizza, peynir, jambon, sos",
+    "slug": "stromboli",
+    "base_price": 149.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/sbarro/stromboli.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3202,
+    "avg_rating": 4.8,
+    "tags": [
+      "ozel"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "cd99c4b3-f8d2-45b0-9c97-6f2eae0b89b6",
+    "brand_id": "brand_sbarro",
+    "brand_name": "Sbarro",
+    "category_id": "7a1edb19-202f-4513-b44e-c87889c5208d",
+    "name": "Spaghetti Bolognese",
+    "description": "Spagetti, bolonez sos",
+    "slug": "spaghetti-bolognese",
+    "base_price": 129.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/sbarro/spaghetti-bolognese.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [
+      {
+        "id": "2e711c9e-1c28-4ec8-a5cf-c35378a2b635",
+        "name": "Ekstra",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "0fb7111c-68ae-4ee9-b432-54571397cae2",
+            "name": "Parmesan Peyniri",
+            "price": 15
+          },
+          {
+            "id": "ca4db4de-16ff-4dc5-9173-fbe7aa3b4e2d",
+            "name": "Garlic Bread",
+            "price": 25
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 742,
+    "avg_rating": 4.5,
+    "tags": [
+      "makarna",
+      "klasik"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "7b480b08-de20-4251-9825-c44d06da1472",
+    "brand_id": "brand_sbarro",
+    "brand_name": "Sbarro",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Garlic Bread",
+    "description": "Sarımsaklı ekmek",
+    "slug": "garlic-bread",
+    "base_price": 54.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/sbarro/garlic-bread.webp",
+    "preparation_time_min": 5,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1312,
+    "avg_rating": 3.9,
+    "tags": [
+      "yan_urun"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "b3e31e1d-2693-4503-81c1-4144f2e26108",
+    "brand_id": "brand_sbarro",
+    "brand_name": "Sbarro",
+    "category_id": "c9f03245-7bdc-4f65-8c79-371db9e6cbcb",
+    "name": "Cheesecake",
+    "description": "New York usulü cheesecake",
+    "slug": "cheesecake",
+    "base_price": 79.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/sbarro/cheesecake.webp",
+    "preparation_time_min": 2,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1363,
+    "avg_rating": 4.8,
+    "tags": [
+      "tatli",
+      "ozel"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "a6bb2344-558d-4338-8f25-ecd6e49bc2bf",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "812a534c-777a-489e-b87a-6f4be0403ae0",
+    "name": "Et Döner Porsiyon",
+    "description": "Porsiyon et döner, pilav, salata",
+    "slug": "et-doner-porsiyon",
+    "base_price": 199.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/et-d-ner-porsiyon.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "9208ebac-ea6c-4381-923e-e03db34d1a06",
+        "name": "Garnitür Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "75b8739e-ded5-4b24-87b8-2954f824267e",
+            "name": "Pilav + Salata",
+            "price": 0
+          },
+          {
+            "id": "0cf10874-7abb-4934-b617-1cd14c022a33",
+            "name": "Patates + Salata",
+            "price": 0
+          },
+          {
+            "id": "9a0589be-6f41-4da8-a913-9d882fcf82df",
+            "name": "Sadece Pilav",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "id": "1c09bfee-e2f3-417f-8c6b-95698be0b688",
+        "name": "Sos Tercihi",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "bf7e2d5c-0a71-419b-9dc6-78282a26acfc",
+            "name": "Acı Sos",
+            "price": 0
+          },
+          {
+            "id": "b435f06a-7c28-443e-b1c9-143f33409263",
+            "name": "Sarımsaklı Yoğurt",
+            "price": 0
+          },
+          {
+            "id": "375d8fa3-c3d5-4075-83f4-295fac986a6a",
+            "name": "Ketçap-Mayonez",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": false,
+    "order_count_30d": 2368,
+    "avg_rating": 4.2,
+    "tags": [
+      "et",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "492acf8a-9fd6-4fb2-8419-7e91002d1ca9",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "812a534c-777a-489e-b87a-6f4be0403ae0",
+    "name": "Et Döner Dürüm",
+    "description": "Et döner, lavaş, soğan, domates",
+    "slug": "et-doner-durum",
+    "base_price": 169.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/et-d-ner-d-r-m.webp",
+    "preparation_time_min": 6,
+    "choice_groups": [
+      {
+        "id": "d7f2884f-832c-432b-9286-cd55b3aab590",
+        "name": "Lavaş Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "9e75c563-036a-435f-a381-81e696c6f5fc",
+            "name": "Normal Lavaş",
+            "price": 0
+          },
+          {
+            "id": "b9e298b9-9214-4845-b318-495cde805f31",
+            "name": "Tam Buğday Lavaş",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "id": "b42118d2-184b-4ef3-92ca-b8ae5ac95c42",
+        "name": "İçerik Tercihi",
+        "min_select": 0,
+        "max_select": 4,
+        "items": [
+          {
+            "id": "ddf72d46-2f92-45cc-afb9-0a91e8d5bb15",
+            "name": "Soğan",
+            "price": 0
+          },
+          {
+            "id": "846aef57-5ef8-408a-a7b9-88556316bb65",
+            "name": "Domates",
+            "price": 0
+          },
+          {
+            "id": "1e588670-2c4c-49d0-9305-960bd6f7b54b",
+            "name": "Maydanoz",
+            "price": 0
+          },
+          {
+            "id": "e22967c8-93cf-4150-8124-8a2e43cda955",
+            "name": "Turşu",
+            "price": 0
+          },
+          {
+            "id": "ec53c9ea-d9dd-42a7-8500-f6620cdfb268",
+            "name": "Acı Biber",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2846,
+    "avg_rating": 4.1,
+    "tags": [
+      "et",
+      "durum"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "e755ca89-02c6-43ce-aade-cd68eb6e4d74",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "812a534c-777a-489e-b87a-6f4be0403ae0",
+    "name": "Tavuk Döner Porsiyon",
+    "description": "Porsiyon tavuk döner, pilav, salata",
+    "slug": "tavuk-doner-porsiyon",
+    "base_price": 159.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/tavuk-d-ner-porsiyon.webp",
+    "preparation_time_min": 8,
+    "choice_groups": [
+      {
+        "id": "0af0ed4b-e438-40b2-a386-62789d5b1632",
+        "name": "Garnitür Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "d33fc363-1860-4ea6-a5d1-c550fc167ba5",
+            "name": "Pilav + Salata",
+            "price": 0
+          },
+          {
+            "id": "c88d93a3-9c48-49d3-b588-18145b378cb9",
+            "name": "Patates + Salata",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1749,
+    "avg_rating": 3.7,
+    "tags": [
+      "tavuk",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "eb65a265-749c-4cf8-8386-e2ce39d8d204",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "812a534c-777a-489e-b87a-6f4be0403ae0",
+    "name": "İskender",
+    "description": "İskender kebap, tereyağ, yoğurt, domates sosu",
+    "slug": "i-skender",
+    "base_price": 249.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/i-skender.webp",
+    "preparation_time_min": 12,
+    "choice_groups": [
+      {
+        "id": "330fae22-9d35-44b9-bf6d-a008260266f1",
+        "name": "Porsiyon",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "43f91a9a-7348-4813-b967-2a8c5cd015e6",
+            "name": "Normal Porsiyon",
+            "price": 0
+          },
+          {
+            "id": "808170ba-c35c-44a9-9e75-2ad9fa607887",
+            "name": "1.5 Porsiyon",
+            "price": 75
+          },
+          {
+            "id": "450fc29a-6ee3-440e-a208-298bba121c0b",
+            "name": "Çift Porsiyon",
+            "price": 130
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3166,
+    "avg_rating": 4.3,
+    "tags": [
+      "premium",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "35525f83-b192-4e1d-9cd8-e100f44df70e",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "ab9002ca-37f1-49df-896c-94fbe8e048e0",
+    "name": "Lahmacun",
+    "description": "İnce hamur, kıyma, biber, domates",
+    "slug": "lahmacun",
+    "base_price": 59.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/lahmacun.webp",
+    "preparation_time_min": 7,
+    "choice_groups": [
+      {
+        "id": "395e92bf-11c2-4384-8845-c3bf5db285e0",
+        "name": "Adet",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "265b365a-6cb5-4b7b-976b-6802efa73f26",
+            "name": "1 Adet",
+            "price": 0
+          },
+          {
+            "id": "abdd9e12-4ca0-4a86-a46e-faaa73b7f0f8",
+            "name": "2 Adet",
+            "price": 50
+          },
+          {
+            "id": "607498cf-f692-44ff-bf53-e82462a9e530",
+            "name": "3 Adet",
+            "price": 95
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3164,
+    "avg_rating": 4.6,
+    "tags": [
+      "geleneksel"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "e327d59c-9850-420f-9a2b-81c6cdc5d730",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "2abbc20a-7558-424f-8666-300d04df11f6",
+    "name": "Mercimek Çorbası",
+    "description": "Geleneksel mercimek çorbası",
+    "slug": "mercimek-corbasi",
+    "base_price": 49.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/mercimek-orbas.webp",
+    "preparation_time_min": 3,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1565,
+    "avg_rating": 3.8,
+    "tags": [
+      "corba",
+      "geleneksel"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "3d65bc10-9c4d-47d2-89a7-47ae625a8445",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "c9f03245-7bdc-4f65-8c79-371db9e6cbcb",
+    "name": "Künefe",
+    "description": "Sıcak künefe, kaymak, antep fıstığı",
+    "slug": "kunefe",
+    "base_price": 89.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/k-nefe.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [
+      {
+        "id": "90b988b7-fd7f-4b54-bb73-b213be717015",
+        "name": "Servis Tercihi",
+        "min_select": 0,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "e0248cc9-2048-4572-992d-ba0e7548abc6",
+            "name": "Kaymak Ekstra",
+            "price": 15
+          },
+          {
+            "id": "02009ecf-99a0-4dc5-a8f9-752c9c0bd591",
+            "name": "Dondurma Ekle",
+            "price": 20
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": true,
+    "is_available": true,
+    "order_count_30d": 1359,
+    "avg_rating": 4.8,
+    "tags": [
+      "tatli",
+      "geleneksel"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "abf8cc5f-abc2-440f-940b-d7ac4f3a42e3",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Ayran",
+    "description": "Taze ayran",
+    "slug": "ayran",
+    "base_price": 24.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-donerci/ayran.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2358,
+    "avg_rating": 4.6,
+    "tags": [
+      "icecek",
+      "geleneksel"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "a3c54a67-d84d-4f4f-a6c7-676da5dd5a64",
+    "brand_id": "brand_usta_donerci",
+    "brand_name": "Usta Dönerci",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Şalgam",
+    "description": "Şalgam suyu",
+    "slug": "salgam",
+    "base_price": 29.99,
+    "discounted_price": 24.65,
+    "image_url": "/images/menu/usta-donerci/algam.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [
+      {
+        "id": "fccff1ff-5045-4c9c-8f2b-19bf88720bd7",
+        "name": "Acılık Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "1b7e61b0-5228-4818-9b32-d8f841a518e5",
+            "name": "Acısız",
+            "price": 0
+          },
+          {
+            "id": "b976cc24-4127-43e9-9739-63774d105fcb",
+            "name": "Acılı",
+            "price": 0
+          },
+          {
+            "id": "ac69395b-1cad-40bb-9f9f-acc78db2e9eb",
+            "name": "Ekstra Acılı",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": false,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 68,
+    "avg_rating": 3.9,
+    "tags": [
+      "icecek",
+      "geleneksel"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "b158cd28-ac31-43c0-bded-d05c281a8e70",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "ab9002ca-37f1-49df-896c-94fbe8e048e0",
+    "name": "Kıymalı Pide",
+    "description": "Kıyma, domates, biber, odun fırınında",
+    "slug": "kiymali-pide",
+    "base_price": 139.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/k-ymal-pide.webp",
+    "preparation_time_min": 12,
+    "choice_groups": [
+      {
+        "id": "c10ca254-c7bb-43ff-a61a-3ac779ee5600",
+        "name": "Hamur Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "ae3f607d-facc-491b-9ebb-873b62a6077d",
+            "name": "Açık Pide",
+            "price": 0
+          },
+          {
+            "id": "093d5901-d01c-47dc-8da2-b100a08e2ae5",
+            "name": "Kapalı Pide",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "id": "71846dc1-cca7-4508-bfcc-ce2d548eea01",
+        "name": "Ekstra Malzeme",
+        "min_select": 0,
+        "max_select": 2,
+        "items": [
+          {
+            "id": "58d4fe59-bdac-4f9e-b0a5-ac1abfc452d6",
+            "name": "Ekstra Kaşar",
+            "price": 20
+          },
+          {
+            "id": "8c2b7a09-f986-46ed-a040-f2701891d7c6",
+            "name": "Yumurta",
+            "price": 10
+          },
+          {
+            "id": "b7c37182-2995-4382-bf47-f2a8d24fa098",
+            "name": "Sucuk Ekle",
+            "price": 25
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3293,
+    "avg_rating": 4.9,
+    "tags": [
+      "klasik",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "6ae305b3-6063-462d-8d2a-8c3065f6f433",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "ab9002ca-37f1-49df-896c-94fbe8e048e0",
+    "name": "Karışık Pide",
+    "description": "Kıyma, kuşbaşı, kaşar, odun fırınında",
+    "slug": "karisik-pide",
+    "base_price": 159.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/kar-k-pide.webp",
+    "preparation_time_min": 12,
+    "choice_groups": [
+      {
+        "id": "c6cc118a-7e72-4109-96a2-9dfa709c99bc",
+        "name": "Hamur Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "3cc7aa66-8da9-468b-88dc-ce0bf71c7be8",
+            "name": "Açık Pide",
+            "price": 0
+          },
+          {
+            "id": "13fb0429-bee8-46f2-a8c5-0e785c984287",
+            "name": "Kapalı Pide",
+            "price": 10
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2519,
+    "avg_rating": 4.8,
+    "tags": [
+      "karisik",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "fe60402a-e611-44e2-a257-fdb02f3a2b66",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "ab9002ca-37f1-49df-896c-94fbe8e048e0",
+    "name": "Kuşbaşılı Pide",
+    "description": "Kuşbaşı et, biber, domates",
+    "slug": "kusbasili-pide",
+    "base_price": 169.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/ku-ba-l-pide.webp",
+    "preparation_time_min": 14,
+    "choice_groups": [
+      {
+        "id": "8fd7bb4b-887f-4bd4-add8-5fe733cc7390",
+        "name": "Hamur Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "48760927-98dc-49f3-afe1-fad91632d304",
+            "name": "Açık Pide",
+            "price": 0
+          },
+          {
+            "id": "1ca07ce6-234e-4d7b-bb1f-faf19bbca81c",
+            "name": "Kapalı Pide",
+            "price": 10
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1978,
+    "avg_rating": 4.7,
+    "tags": [
+      "et",
+      "premium"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "1907db2a-8865-45fb-a605-b17eb9d11106",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "ab9002ca-37f1-49df-896c-94fbe8e048e0",
+    "name": "Peynirli Pide",
+    "description": "Kaşar peyniri, odun fırınında",
+    "slug": "peynirli-pide",
+    "base_price": 119.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/peynirli-pide.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2715,
+    "avg_rating": 4.6,
+    "tags": [
+      "peynirli",
+      "vejetaryen"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "f0e5b41f-7770-42ff-b54a-8e983e64ddf0",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "ab9002ca-37f1-49df-896c-94fbe8e048e0",
+    "name": "Sucuklu Pide",
+    "description": "Sucuk, kaşar peyniri",
+    "slug": "sucuklu-pide",
+    "base_price": 149.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/sucuklu-pide.webp",
+    "preparation_time_min": 10,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": true,
+    "is_available": true,
+    "order_count_30d": 3484,
+    "avg_rating": 4.9,
+    "tags": [
+      "sucuklu"
+    ],
+    "allergens": [
+      "gluten",
+      "süt"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "2b4fa9a8-3a88-42ce-84b2-d81878c9968f",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "ab9002ca-37f1-49df-896c-94fbe8e048e0",
+    "name": "Kıymalı Lahmacun",
+    "description": "İnce hamur, kıyma, maydanoz, limon",
+    "slug": "kiymali-lahmacun",
+    "base_price": 54.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/k-ymal-lahmacun.webp",
+    "preparation_time_min": 7,
+    "choice_groups": [
+      {
+        "id": "bc1ccd38-ac47-4b9b-bf39-717ed656ea3d",
+        "name": "Adet",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "f68a6256-e0e1-4ca6-84ad-e93b46f91824",
+            "name": "1 Adet",
+            "price": 0
+          },
+          {
+            "id": "050d3cc5-aeae-4d77-863b-9ea4ac422c76",
+            "name": "2 Adet",
+            "price": 45
+          },
+          {
+            "id": "3bdffbc7-6384-473b-b2c8-f4f43ee44d30",
+            "name": "3 Adet",
+            "price": 85
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2868,
+    "avg_rating": 4.7,
+    "tags": [
+      "geleneksel",
+      "bestseller"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "17d8be2f-d180-4a38-9488-de56b9a72c53",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "2abbc20a-7558-424f-8666-300d04df11f6",
+    "name": "Mercimek Çorbası",
+    "description": "Geleneksel mercimek çorbası",
+    "slug": "mercimek-corbasi",
+    "base_price": 49.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/mercimek-orbas.webp",
+    "preparation_time_min": 3,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": true,
+    "is_available": true,
+    "order_count_30d": 1422,
+    "avg_rating": 4.8,
+    "tags": [
+      "corba"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "ebad4216-6973-4cca-809f-524f13f674db",
+    "brand_id": "brand_usta_pideci",
+    "brand_name": "Usta Pideci",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Ayran",
+    "description": "Taze ayran",
+    "slug": "ayran",
+    "base_price": 24.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/usta-pideci/ayran.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3226,
+    "avg_rating": 4.8,
+    "tags": [
+      "icecek"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "89e029b0-f496-4b26-877a-af4ec0e625e4",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "c60165b9-4be0-46b1-8610-5f9959ca88d1",
+    "name": "Dana Kavurma",
+    "description": "Geleneksel dana kavurma, pilav, salata",
+    "slug": "dana-kavurma",
+    "base_price": 269.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/dana-kavurma.webp",
+    "preparation_time_min": 15,
+    "choice_groups": [
+      {
+        "id": "8b1bd129-c9ce-4518-8583-1dd988562933",
+        "name": "Garnitür Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "e5e5206c-b7a2-4141-8f41-c24b739c7905",
+            "name": "Tereyağlı Pilav + Salata",
+            "price": 0
+          },
+          {
+            "id": "e837ea07-ad18-4313-9e6c-f5576414131d",
+            "name": "Bulgur Pilavı + Salata",
+            "price": 0
+          },
+          {
+            "id": "da074cdd-7e17-45e7-8af9-95a47b0df688",
+            "name": "Patates Püresi + Salata",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "id": "37bc606c-0b23-42d4-8747-77477606a4d4",
+        "name": "Porsiyon",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "0a2cc572-f357-4b67-a84b-5e7c00875126",
+            "name": "Normal Porsiyon",
+            "price": 0
+          },
+          {
+            "id": "5a7b2dbc-9e55-408c-84dc-9bc7fe4c6b40",
+            "name": "1.5 Porsiyon",
+            "price": 80
+          },
+          {
+            "id": "de002f8f-f572-4eb8-a393-858fb6892170",
+            "name": "Çift Porsiyon",
+            "price": 150
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": true,
+    "is_available": true,
+    "order_count_30d": 1655,
+    "avg_rating": 4.4,
+    "tags": [
+      "et",
+      "bestseller",
+      "geleneksel"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "d37502f0-0d3e-4fcf-b38e-a095ed2e8f8e",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "c60165b9-4be0-46b1-8610-5f9959ca88d1",
+    "name": "Kuzu Tandır",
+    "description": "Fırında kuzu tandır, pilav, piyaz",
+    "slug": "kuzu-tandir",
+    "base_price": 299.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/kuzu-tand-r.webp",
+    "preparation_time_min": 15,
+    "choice_groups": [
+      {
+        "id": "57e05cfc-3024-4cb4-b0bd-6b0b00df8724",
+        "name": "Garnitür Seçimi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "de2ea0dc-0892-4703-bb0c-ea8c3620ce43",
+            "name": "Pilav + Piyaz",
+            "price": 0
+          },
+          {
+            "id": "2d63b915-7a15-4eb1-a351-39755405069e",
+            "name": "Pilav + Salata",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2209,
+    "avg_rating": 4.8,
+    "tags": [
+      "kuzu",
+      "premium",
+      "bestseller"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "2edd82c4-5a7a-4f2e-8180-f0bfd04d3dfa",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "c60165b9-4be0-46b1-8610-5f9959ca88d1",
+    "name": "Köfte Porsiyon",
+    "description": "El yapımı köfte, pilav, közlenmiş biber",
+    "slug": "kofte-porsiyon",
+    "base_price": 189.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/k-fte-porsiyon.webp",
+    "preparation_time_min": 12,
+    "choice_groups": [
+      {
+        "id": "7abc0f8e-5228-4e21-b0e4-8f8b3c5a3c70",
+        "name": "Adet",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "174bee94-6172-49ac-962b-5f1eb3022783",
+            "name": "4 Adet Köfte",
+            "price": 0
+          },
+          {
+            "id": "b6c5e2f4-af53-4d6d-8445-2be3efe17831",
+            "name": "6 Adet Köfte",
+            "price": 50
+          },
+          {
+            "id": "5e667d7d-5dd2-4289-a9ae-2c765e649bbc",
+            "name": "8 Adet Köfte",
+            "price": 95
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2473,
+    "avg_rating": 4.2,
+    "tags": [
+      "kofte",
+      "geleneksel"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "05976d16-3510-4a86-8f65-b7c8b029da58",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "c60165b9-4be0-46b1-8610-5f9959ca88d1",
+    "name": "Beyti Sarma",
+    "description": "Beyti kebap, yoğurt, tereyağlı domates sosu",
+    "slug": "beyti-sarma",
+    "base_price": 229.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/beyti-sarma.webp",
+    "preparation_time_min": 15,
+    "choice_groups": [
+      {
+        "id": "365a7069-c3f6-4f47-9650-3e1acd83ad18",
+        "name": "Et Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "51f004bc-49c1-4eef-83b3-29a8387dc205",
+            "name": "Dana Et",
+            "price": 0
+          },
+          {
+            "id": "ded693e5-7079-498f-9a62-401646fabffd",
+            "name": "Kuzu Et",
+            "price": 30
+          },
+          {
+            "id": "12a7348c-f4ce-4d8f-bb1d-b90ded5d3f3a",
+            "name": "Karışık (Dana+Kuzu)",
+            "price": 15
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 813,
+    "avg_rating": 4.4,
+    "tags": [
+      "kebap",
+      "bestseller"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "45e50eba-ff5c-4996-9989-585e29cdd1dd",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "c60165b9-4be0-46b1-8610-5f9959ca88d1",
+    "name": "Kuzu Pirzola",
+    "description": "Izgara kuzu pirzola, patates püresi",
+    "slug": "kuzu-pirzola",
+    "base_price": 349.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/kuzu-pirzola.webp",
+    "preparation_time_min": 18,
+    "choice_groups": [
+      {
+        "id": "c0e76590-86ac-4236-99f1-b314fb60abd7",
+        "name": "Pirzola Adedi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "4f47dfe3-261c-4a2b-86c2-3ad77ab82394",
+            "name": "4 Parça",
+            "price": 0
+          },
+          {
+            "id": "198d688f-5648-4b6a-aa8a-f841a8b7470e",
+            "name": "6 Parça",
+            "price": 100
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": true,
+    "is_available": true,
+    "order_count_30d": 778,
+    "avg_rating": 4.3,
+    "tags": [
+      "kuzu",
+      "premium"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "2b9f2027-1c10-40ab-8a9d-6645f28e1970",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "2abbc20a-7558-424f-8666-300d04df11f6",
+    "name": "Mercimek Çorbası",
+    "description": "Geleneksel mercimek çorbası",
+    "slug": "mercimek-corbasi",
+    "base_price": 49.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/mercimek-orbas.webp",
+    "preparation_time_min": 3,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2821,
+    "avg_rating": 4.5,
+    "tags": [
+      "corba"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "d3cfc916-2690-450a-adfe-d1a33acf6139",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "24d362f3-e9f1-410e-b6ee-e65ec62c27e7",
+    "name": "Piyaz",
+    "description": "Geleneksel piyaz salatası",
+    "slug": "piyaz",
+    "base_price": 49.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/piyaz.webp",
+    "preparation_time_min": 4,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 2678,
+    "avg_rating": 4.7,
+    "tags": [
+      "salata",
+      "geleneksel"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "1d6b78c9-38e3-4ed1-a04c-283848f0e8db",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "c9f03245-7bdc-4f65-8c79-371db9e6cbcb",
+    "name": "Baklava",
+    "description": "Antep fıstıklı baklava",
+    "slug": "baklava",
+    "base_price": 119.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/baklava.webp",
+    "preparation_time_min": 2,
+    "choice_groups": [
+      {
+        "id": "98454e7a-bc6f-48d2-961f-acd8a528291f",
+        "name": "Porsiyon",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "de0e5909-a710-493c-b65e-f92afae826b6",
+            "name": "4 Dilim",
+            "price": 0
+          },
+          {
+            "id": "47d6f9ea-34a7-4337-bbe9-aa6184eef47b",
+            "name": "6 Dilim",
+            "price": 50
+          },
+          {
+            "id": "64c34b0e-bc7e-4c4c-83d5-a7cabdec212b",
+            "name": "1 Tepsi (12 Dilim)",
+            "price": 150
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 1751,
+    "avg_rating": 4.2,
+    "tags": [
+      "tatli",
+      "premium",
+      "geleneksel"
+    ],
+    "allergens": [
+      "gluten",
+      "süt",
+      "yumurta"
+    ],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "0173e7cc-866b-4294-9fb2-149e975b9ebf",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Ayran",
+    "description": "Taze ayran",
+    "slug": "ayran",
+    "base_price": 24.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/ayran.webp",
+    "preparation_time_min": 1,
+    "choice_groups": [],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 3193,
+    "avg_rating": 4.8,
+    "tags": [
+      "icecek"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  },
+  {
+    "id": "6da7fd53-183c-4cb7-9f97-a56b2faa5f3b",
+    "brand_id": "brand_amasya_et",
+    "brand_name": "Amasya Et",
+    "category_id": "088e8cc8-5fd1-49c2-ae18-c60b0591c599",
+    "name": "Türk Çayı",
+    "description": "Demlik çay",
+    "slug": "turk-cayi",
+    "base_price": 19.99,
+    "discounted_price": null,
+    "image_url": "/images/menu/amasya-et/t-rk-ay.webp",
+    "preparation_time_min": 3,
+    "choice_groups": [
+      {
+        "id": "459c81f2-608c-45c8-8c52-5c662418fce0",
+        "name": "Şeker Tercihi",
+        "min_select": 1,
+        "max_select": 1,
+        "items": [
+          {
+            "id": "6c071558-6702-4389-8d31-0d5ae05a4739",
+            "name": "Şekersiz",
+            "price": 0
+          },
+          {
+            "id": "028fd4de-4996-4840-878e-c04c1d4d0b01",
+            "name": "Az Şekerli",
+            "price": 0
+          },
+          {
+            "id": "99526e6e-b3ce-4bdc-bcc2-b706b70e5a0d",
+            "name": "Normal Şekerli",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "is_popular": true,
+    "is_new": false,
+    "is_available": true,
+    "order_count_30d": 862,
+    "avg_rating": 4.9,
+    "tags": [
+      "icecek",
+      "geleneksel"
+    ],
+    "allergens": [],
+    "created_at": "2023-06-01T00:00:00Z",
+    "updated_at": "2025-12-01T00:00:00Z"
+  }
+]
